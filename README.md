@@ -47,7 +47,8 @@ Calculator/
 
 ## 📸 Screenshot
 
-<img width="414" height="675" alt="image" src="https://github.com/user-attachments/assets/0d4f829d-5757-4c7a-9932-251af0214bae" />
+<img width="386" height="619" alt="image" src="https://github.com/user-attachments/assets/6981a536-23c7-4d1b-97a7-700911cbb9f4" />
+
 
 ## 👨‍💻 Author
 
